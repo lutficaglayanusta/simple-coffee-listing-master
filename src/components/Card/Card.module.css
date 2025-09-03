@@ -1,0 +1,43 @@
+.image{
+    border-radius: 10px;
+    margin-bottom: 0.5rem;
+}
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+.rating{
+    flex-grow: 1;
+    color: white;
+}
+.item{
+    position: relative;
+}
+.popular{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #F6C768;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.625rem;
+    font-weight: bold;
+}
+.name{
+    color: white;
+}
+.price{
+    background-color: #BEE3CC;
+    border-radius: 8px;
+    padding: 5px;
+    font-size: 0.75rem;
+}
+.out{
+    color: #ED735D;
+}
+.votes{
+    color: #6F757C;
+}

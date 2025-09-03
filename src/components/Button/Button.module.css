@@ -1,0 +1,21 @@
+.change{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1rem;
+    gap: 1rem;
+}
+.change button{
+    border-radius: 10px;
+    padding: 10px;
+    border: none;
+    font-size: 0.875rem;
+    background-color: #1B1D1F;
+    color: white;
+}
+.change button:hover{
+    background-color: #4D5562;
+    color: white;
+    cursor: pointer;
+   
+}
